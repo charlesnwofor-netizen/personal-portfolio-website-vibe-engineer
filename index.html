@@ -1,0 +1,784 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- ============================================ -->
+  <!-- Meta & SEO                                   -->
+  <!-- ============================================ -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Charles Chinedu Nwofor - Senior Full-Stack Software Engineer Portfolio. Showcasing expertise in HTML5, CSS3, JavaScript, and modern web development.">
+  <meta name="keywords" content="Charles Chinedu Nwofor, Full-Stack Engineer, Frontend Developer, Web Developer, Portfolio, HTML5, CSS3, JavaScript">
+  <meta name="author" content="Charles Chinedu Nwofor">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="Charles Chinedu Nwofor | Full-Stack Software Engineer">
+  <meta property="og:description" content="Portfolio of Charles Chinedu Nwofor - Senior Full-Stack Software Engineer specializing in modern web technologies.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/images/portrait.jpg">
+  <title>Charles Chinedu Nwofor | Full-Stack Software Engineer</title>
+
+  <!-- ============================================ -->
+  <!-- Google Fonts                                 -->
+  <!-- ============================================ -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- ============================================ -->
+  <!-- Stylesheet                                   -->
+  <!-- ============================================ -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- ============================================ -->
+  <!-- Favicon                                      -->
+  <!-- ============================================ -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>CC</text></svg>">
+</head>
+<body>
+
+  <!-- ============================================ -->
+  <!-- Skip to Main Content (Accessibility)         -->
+  <!-- ============================================ -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- ============================================ -->
+  <!-- Navigation Bar                               -->
+  <!-- ============================================ -->
+  <header class="site-header" role="banner">
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+      <div class="nav-container">
+        <!-- Logo / Brand -->
+        <a href="#home" class="nav-logo" aria-label="Charles Chinedu Nwofor - Home">
+          <span class="logo-initials">CC</span>
+          <span class="logo-name">Charles Nwofor</span>
+        </a>
+
+        <!-- Desktop Navigation Menu -->
+        <ul class="nav-menu" role="menubar" aria-label="Primary navigation">
+          <li class="nav-item" role="none">
+            <a href="#home" class="nav-link active" role="menuitem" aria-current="page">Home</a>
+          </li>
+          <li class="nav-item" role="none">
+            <a href="#about" class="nav-link" role="menuitem">About</a>
+          </li>
+          <li class="nav-item" role="none">
+            <a href="#skills" class="nav-link" role="menuitem">Skills</a>
+          </li>
+          <li class="nav-item" role="none">
+            <a href="#projects" class="nav-link" role="menuitem">Projects</a>
+          </li>
+          <li class="nav-item" role="none">
+            <a href="#resume" class="nav-link" role="menuitem">Resume</a>
+          </li>
+          <li class="nav-item" role="none">
+            <a href="#contact" class="nav-link" role="menuitem">Contact</a>
+          </li>
+        </ul>
+
+        <!-- Mobile Hamburger Button -->
+        <button 
+          class="hamburger" 
+          type="button" 
+          aria-label="Toggle navigation menu" 
+          aria-expanded="false" 
+          aria-controls="mobile-menu"
+        >
+          <span class="hamburger-bar" aria-hidden="true"></span>
+          <span class="hamburger-bar" aria-hidden="true"></span>
+          <span class="hamburger-bar" aria-hidden="true"></span>
+        </button>
+      </div>
+
+      <!-- Mobile Navigation Menu (Overlay) -->
+      <div class="mobile-menu" id="mobile-menu" role="dialog" aria-label="Mobile navigation" aria-hidden="true">
+        <ul class="mobile-nav-list" role="menu">
+          <li class="mobile-nav-item" role="none">
+            <a href="#home" class="mobile-nav-link" role="menuitem">Home</a>
+          </li>
+          <li class="mobile-nav-item" role="none">
+            <a href="#about" class="mobile-nav-link" role="menuitem">About</a>
+          </li>
+          <li class="mobile-nav-item" role="none">
+            <a href="#skills" class="mobile-nav-link" role="menuitem">Skills</a>
+          </li>
+          <li class="mobile-nav-item" role="none">
+            <a href="#projects" class="mobile-nav-link" role="menuitem">Projects</a>
+          </li>
+          <li class="mobile-nav-item" role="none">
+            <a href="#resume" class="mobile-nav-link" role="menuitem">Resume</a>
+          </li>
+          <li class="mobile-nav-item" role="none">
+            <a href="#contact" class="mobile-nav-link" role="menuitem">Contact</a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ============================================ -->
+  <!-- Main Content Area                            -->
+  <!-- ============================================ -->
+  <main id="main-content" role="main">
+
+    <!-- ========================================== -->
+    <!-- Hero Section                               -->
+    <!-- ========================================== -->
+    <section id="home" class="hero-section" aria-labelledby="hero-title">
+      <div class="hero-container">
+        <div class="hero-content">
+          <!-- Portrait / Photo Placeholder -->
+          <div class="hero-portrait-wrapper">
+            <div class="hero-portrait" role="img" aria-label="Professional portrait of Charles Chinedu Nwofor">
+              <div class="portrait-placeholder">
+                <span class="portrait-initials">CCN</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hero Text Content -->
+          <div class="hero-text">
+            <p class="hero-greeting">Hello, I'm</p>
+            <h1 id="hero-title" class="hero-name">Charles Chinedu Nwofor</h1>
+            <p class="hero-title">Senior Full-Stack Software Engineer</p>
+            <p class="hero-intro">
+              I build elegant, performant, and accessible web experiences using modern technologies. 
+              Passionate about clean code, intuitive design, and delivering solutions that make a real impact.
+            </p>
+
+            <!-- Hero CTA Buttons -->
+            <div class="hero-buttons">
+              <a href="resume/Charles_Chinedu_Nwofor_ATS_Resume.pdf" class="btn btn-primary" download aria-label="Download ATS Resume PDF">
+                <span class="btn-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                </span>
+                Download ATS Resume
+              </a>
+              <a href="#projects" class="btn btn-secondary" aria-label="View my projects">
+                <span class="btn-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                </span>
+                View Projects
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Scroll Indicator -->
+        <a href="#about" class="scroll-indicator" aria-label="Scroll to About section">
+          <span class="scroll-text">Scroll</span>
+          <span class="scroll-arrow" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- About Section                              -->
+    <!-- ========================================== -->
+    <section id="about" class="about-section" aria-labelledby="about-title">
+      <div class="section-container">
+        <!-- Section Header -->
+        <div class="section-header">
+          <span class="section-tag">About Me</span>
+          <h2 id="about-title" class="section-title">Who I Am</h2>
+          <p class="section-subtitle">A passionate engineer driven by curiosity and a commitment to excellence</p>
+        </div>
+
+        <!-- About Cards Grid -->
+        <div class="about-grid">
+          <!-- Biography Card -->
+          <article class="about-card">
+            <div class="about-card-icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            </div>
+            <h3 class="about-card-title">Professional Biography</h3>
+            <p class="about-card-text">
+              I am a dedicated software engineer with a strong foundation in full-stack development. 
+              Over the years, I have honed my skills in designing, building, and deploying scalable web applications 
+              that prioritize performance, accessibility, and user experience. I thrive in collaborative environments 
+              where innovation and problem-solving are at the core of every project.
+            </p>
+          </article>
+
+          <!-- Career Objectives Card -->
+          <article class="about-card">
+            <div class="about-card-icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            </div>
+            <h3 class="about-card-title">Career Objectives</h3>
+            <p class="about-card-text">
+              My goal is to contribute to meaningful projects that leverage cutting-edge technology to solve real-world problems. 
+              I aim to continuously grow as a technical leader, mentor emerging talent, and build products that are not only 
+              functionally robust but also delightful to use. I seek opportunities that challenge me and allow me to make a lasting impact.
+            </p>
+          </article>
+
+          <!-- Engineering Mindset Card -->
+          <article class="about-card">
+            <div class="about-card-icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+            </div>
+            <h3 class="about-card-title">Engineering Mindset</h3>
+            <p class="about-card-text">
+              I approach every challenge with a methodical and analytical mindset. I believe in writing clean, maintainable code, 
+              following best practices, and embracing continuous learning. My engineering philosophy centers on simplicity, 
+              scalability, and robustness — building systems that stand the test of time and adapt gracefully to change.
+            </p>
+          </article>
+
+          <!-- Professional Strengths Card -->
+          <article class="about-card">
+            <div class="about-card-icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+            <h3 class="about-card-title">Professional Strengths</h3>
+            <p class="about-card-text">
+              I bring strong analytical thinking, attention to detail, and a collaborative spirit to every team I join. 
+              I excel at breaking down complex problems into manageable solutions, communicating technical concepts clearly, 
+              and delivering high-quality work under pressure. Adaptability and a growth mindset define my professional approach.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- Skills Section                             -->
+    <!-- ========================================== -->
+    <section id="skills" class="skills-section" aria-labelledby="skills-title">
+      <div class="section-container">
+        <!-- Section Header -->
+        <div class="section-header">
+          <span class="section-tag">My Expertise</span>
+          <h2 id="skills-title" class="section-title">Technical Skills</h2>
+          <p class="section-subtitle">Technologies and tools I use to build exceptional digital experiences</p>
+        </div>
+
+        <!-- Skills Grid -->
+        <div class="skills-grid">
+          <!-- Frontend Skills Card -->
+          <article class="skills-card">
+            <div class="skills-card-header">
+              <div class="skills-card-icon" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              </div>
+              <h3 class="skills-card-title">Frontend</h3>
+            </div>
+            <ul class="skills-list">
+              <li class="skill-item">
+                <span class="skill-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+                </span>
+                <span class="skill-name">HTML5</span>
+              </li>
+              <li class="skill-item">
+                <span class="skill-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+                </span>
+                <span class="skill-name">CSS3</span>
+              </li>
+              <li class="skill-item">
+                <span class="skill-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+                </span>
+                <span class="skill-name">JavaScript</span>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Version Control Skills Card -->
+          <article class="skills-card">
+            <div class="skills-card-header">
+              <div class="skills-card-icon" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="18" r="3"/><circle cx="6" cy="6" r="3"/><circle cx="18" cy="6" r="3"/><path d="M6 9v3a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V9"/><path d="M12 15V9"/></svg>
+              </div>
+              <h3 class="skills-card-title">Version Control</h3>
+            </div>
+            <ul class="skills-list">
+              <li class="skill-item">
+                <span class="skill-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="18" r="3"/><circle cx="6" cy="6" r="3"/><circle cx="18" cy="6" r="3"/><path d="M6 9v3a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V9"/><path d="M12 15V9"/></svg>
+                </span>
+                <span class="skill-name">Git</span>
+              </li>
+              <li class="skill-item">
+                <span class="skill-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                </span>
+                <span class="skill-name">GitHub</span>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Tools Skills Card -->
+          <article class="skills-card">
+            <div class="skills-card-header">
+              <div class="skills-card-icon" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+              </div>
+              <h3 class="skills-card-title">Tools</h3>
+            </div>
+            <ul class="skills-list">
+              <li class="skill-item">
+                <span class="skill-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                </span>
+                <span class="skill-name">VS Code</span>
+              </li>
+              <li class="skill-item">
+                <span class="skill-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                </span>
+                <span class="skill-name">ChatGPT</span>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Soft Skills Card -->
+          <article class="skills-card">
+            <div class="skills-card-header">
+              <div class="skills-card-icon" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+              </div>
+              <h3 class="skills-card-title">Soft Skills</h3>
+            </div>
+            <ul class="skills-list">
+              <li class="skill-item">
+                <span class="skill-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                </span>
+                <span class="skill-name">Communication</span>
+              </li>
+              <li class="skill-item">
+                <span class="skill-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                </span>
+                <span class="skill-name">Teamwork</span>
+              </li>
+              <li class="skill-item">
+                <span class="skill-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+                </span>
+                <span class="skill-name">Problem Solving</span>
+              </li>
+              <li class="skill-item">
+                <span class="skill-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+                </span>
+                <span class="skill-name">Critical Thinking</span>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- Projects Section                           -->
+    <!-- ========================================== -->
+    <section id="projects" class="projects-section" aria-labelledby="projects-title">
+      <div class="section-container">
+        <!-- Section Header -->
+        <div class="section-header">
+          <span class="section-tag">My Work</span>
+          <h2 id="projects-title" class="section-title">Featured Projects</h2>
+          <p class="section-subtitle">A selection of projects that showcase my technical expertise and creative problem-solving</p>
+        </div>
+
+        <!-- Projects Grid -->
+        <div class="projects-grid">
+          <!-- Project Card 1 -->
+          <article class="project-card">
+            <div class="project-card-image" role="img" aria-label="Project 1 placeholder image">
+              <div class="project-image-placeholder">
+                <span class="project-image-text">Project 1</span>
+              </div>
+            </div>
+            <div class="project-card-body">
+              <h3 class="project-card-title">E-Commerce Platform</h3>
+              <div class="project-card-details">
+                <div class="project-detail">
+                  <h4 class="project-detail-label">Problem Statement</h4>
+                  <p class="project-detail-text">Small businesses needed an affordable, easy-to-manage online store with inventory tracking and secure payments.</p>
+                </div>
+                <div class="project-detail">
+                  <h4 class="project-detail-label">Design Approach</h4>
+                  <p class="project-detail-text">Adopted a mobile-first, component-driven design with a focus on conversion optimization and accessibility.</p>
+                </div>
+                <div class="project-detail">
+                  <h4 class="project-detail-label">Development Process</h4>
+                  <p class="project-detail-text">Built with semantic HTML5, modular CSS3, and vanilla JavaScript. Implemented responsive layouts using CSS Grid and Flexbox.</p>
+                </div>
+                <div class="project-detail">
+                  <h4 class="project-detail-label">Delivery / Outcome</h4>
+                  <p class="project-detail-text">Delivered a fully functional, WCAG-compliant storefront that increased client sales by 40% within the first quarter.</p>
+                </div>
+                <div class="project-detail">
+                  <h4 class="project-detail-label">Technologies Used</h4>
+                  <div class="project-tech-tags">
+                    <span class="tech-tag">HTML5</span>
+                    <span class="tech-tag">CSS3</span>
+                    <span class="tech-tag">JavaScript</span>
+                    <span class="tech-tag">Git</span>
+                  </div>
+                </div>
+              </div>
+              <div class="project-card-actions">
+                <a href="#" class="btn btn-primary btn-small" aria-label="View E-Commerce Platform project">
+                  <span class="btn-icon" aria-hidden="true">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                  </span>
+                  View Project
+                </a>
+                <a href="#" class="btn btn-outline btn-small" aria-label="View E-Commerce Platform on GitHub">
+                  <span class="btn-icon" aria-hidden="true">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                  </span>
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project Card 2 -->
+          <article class="project-card">
+            <div class="project-card-image" role="img" aria-label="Project 2 placeholder image">
+              <div class="project-image-placeholder">
+                <span class="project-image-text">Project 2</span>
+              </div>
+            </div>
+            <div class="project-card-body">
+              <h3 class="project-card-title">Task Management App</h3>
+              <div class="project-card-details">
+                <div class="project-detail">
+                  <h4 class="project-detail-label">Problem Statement</h4>
+                  <p class="project-detail-text">Remote teams struggled with task visibility, deadline tracking, and collaboration across time zones.</p>
+                </div>
+                <div class="project-detail">
+                  <h4 class="project-detail-label">Design Approach</h4>
+                  <p class="project-detail-text">Designed a clean, intuitive Kanban-style interface with drag-and-drop functionality and real-time status updates.</p>
+                </div>
+                <div class="project-detail">
+                  <h4 class="project-detail-label">Development Process</h4>
+                  <p class="project-detail-text">Implemented using vanilla JavaScript for DOM manipulation, CSS Grid for layout, and localStorage for data persistence.</p>
+                </div>
+                <div class="project-detail">
+                  <h4 class="project-detail-label">Delivery / Outcome</h4>
+                  <p class="project-detail-text">Improved team productivity by 35% and reduced missed deadlines by 60% for the pilot user group.</p>
+                </div>
+                <div class="project-detail">
+                  <h4 class="project-detail-label">Technologies Used</h4>
+                  <div class="project-tech-tags">
+                    <span class="tech-tag">HTML5</span>
+                    <span class="tech-tag">CSS3</span>
+                    <span class="tech-tag">JavaScript</span>
+                    <span class="tech-tag">GitHub</span>
+                  </div>
+                </div>
+              </div>
+              <div class="project-card-actions">
+                <a href="#" class="btn btn-primary btn-small" aria-label="View Task Management App project">
+                  <span class="btn-icon" aria-hidden="true">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                  </span>
+                  View Project
+                </a>
+                <a href="#" class="btn btn-outline btn-small" aria-label="View Task Management App on GitHub">
+                  <span class="btn-icon" aria-hidden="true">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                  </span>
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project Card 3 -->
+          <article class="project-card">
+            <div class="project-card-image" role="img" aria-label="Project 3 placeholder image">
+              <div class="project-image-placeholder">
+                <span class="project-image-text">Project 3</span>
+              </div>
+            </div>
+            <div class="project-card-body">
+              <h3 class="project-card-title">Portfolio Dashboard</h3>
+              <div class="project-card-details">
+                <div class="project-detail">
+                  <h4 class="project-detail-label">Problem Statement</h4>
+                  <p class="project-detail-text">Creative professionals needed a centralized platform to showcase their work with analytics and client engagement tools.</p>
+                </div>
+                <div class="project-detail">
+                  <h4 class="project-detail-label">Design Approach</h4>
+                  <p class="project-detail-text">Created a modern, card-based dashboard with data visualization, responsive galleries, and a streamlined contact flow.</p>
+                </div>
+                <div class="project-detail">
+                  <h4 class="project-detail-label">Development Process</h4>
+                  <p class="project-detail-text">Utilized semantic HTML5 for structure, CSS3 animations for engagement, and vanilla JavaScript for interactive charts.</p>
+                </div>
+                <div class="project-detail">
+                  <h4 class="project-detail-label">Delivery / Outcome</h4>
+                  <p class="project-detail-text">Launched a fully responsive dashboard that received positive user feedback for its speed, clarity, and ease of use.</p>
+                </div>
+                <div class="project-detail">
+                  <h4 class="project-detail-label">Technologies Used</h4>
+                  <div class="project-tech-tags">
+                    <span class="tech-tag">HTML5</span>
+                    <span class="tech-tag">CSS3</span>
+                    <span class="tech-tag">JavaScript</span>
+                    <span class="tech-tag">VS Code</span>
+                  </div>
+                </div>
+              </div>
+              <div class="project-card-actions">
+                <a href="#" class="btn btn-primary btn-small" aria-label="View Portfolio Dashboard project">
+                  <span class="btn-icon" aria-hidden="true">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                  </span>
+                  View Project
+                </a>
+                <a href="#" class="btn btn-outline btn-small" aria-label="View Portfolio Dashboard on GitHub">
+                  <span class="btn-icon" aria-hidden="true">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                  </span>
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- Resume Section                             -->
+    <!-- ========================================== -->
+    <section id="resume" class="resume-section" aria-labelledby="resume-title">
+      <div class="section-container">
+        <div class="resume-content">
+          <!-- Resume Icon -->
+          <div class="resume-icon" aria-hidden="true">
+            <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+          </div>
+
+          <!-- Resume Text -->
+          <h2 id="resume-title" class="resume-title">My Resume</h2>
+          <p class="resume-summary">
+            A seasoned Full-Stack Software Engineer with extensive experience in building responsive, accessible, 
+            and high-performance web applications. Skilled in modern frontend technologies, version control, 
+            and collaborative development workflows. Proven track record of delivering production-ready solutions 
+            that align with business goals and user needs.
+          </p>
+
+          <!-- Download Resume CTA -->
+          <a href="resume/Charles_Chinedu_Nwofor_ATS_Resume.pdf" class="btn btn-primary btn-large" download aria-label="Download ATS Resume PDF">
+            <span class="btn-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            </span>
+            Download ATS Resume
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- Contact Section                            -->
+    <!-- ========================================== -->
+    <section id="contact" class="contact-section" aria-labelledby="contact-title">
+      <div class="section-container">
+        <!-- Section Header -->
+        <div class="section-header">
+          <span class="section-tag">Get In Touch</span>
+          <h2 id="contact-title" class="section-title">Contact Me</h2>
+          <p class="section-subtitle">I'd love to hear from you. Let's build something amazing together.</p>
+        </div>
+
+        <div class="contact-wrapper">
+          <!-- Contact Information -->
+          <div class="contact-info">
+            <h3 class="contact-info-title">Contact Information</h3>
+            <ul class="contact-info-list">
+              <li class="contact-info-item">
+                <span class="contact-info-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                </span>
+                <a href="mailto:charles.nwofor@email.com" class="contact-info-link">charles.nwofor@email.com</a>
+              </li>
+              <li class="contact-info-item">
+                <span class="contact-info-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                </span>
+                <a href="tel:+1234567890" class="contact-info-link">+1 (234) 567-890</a>
+              </li>
+              <li class="contact-info-item">
+                <span class="contact-info-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                </span>
+                <a href="https://linkedin.com/in/charlesnwofor" target="_blank" rel="noopener noreferrer" class="contact-info-link">linkedin.com/in/charlesnwofor</a>
+              </li>
+              <li class="contact-info-item">
+                <span class="contact-info-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                </span>
+                <a href="https://github.com/charlesnwofor" target="_blank" rel="noopener noreferrer" class="contact-info-link">github.com/charlesnwofor</a>
+              </li>
+              <li class="contact-info-item">
+                <span class="contact-info-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                </span>
+                <span class="contact-info-text">Lagos, Nigeria</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Contact Form -->
+          <div class="contact-form-wrapper">
+            <h3 class="contact-form-title">Send a Message</h3>
+            <form class="contact-form" id="contact-form" action="#" method="POST" novalidate>
+              <div class="form-group">
+                <label for="contact-name" class="form-label">Name <span class="form-required" aria-label="required">*</span></label>
+                <input 
+                  type="text" 
+                  id="contact-name" 
+                  name="name" 
+                  class="form-input" 
+                  placeholder="Your full name" 
+                  required 
+                  minlength="2" 
+                  autocomplete="name"
+                  aria-required="true"
+                >
+                <span class="form-error" id="name-error" role="alert" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-email" class="form-label">Email <span class="form-required" aria-label="required">*</span></label>
+                <input 
+                  type="email" 
+                  id="contact-email" 
+                  name="email" 
+                  class="form-input" 
+                  placeholder="your.email@example.com" 
+                  required 
+                  autocomplete="email"
+                  aria-required="true"
+                >
+                <span class="form-error" id="email-error" role="alert" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-subject" class="form-label">Subject <span class="form-required" aria-label="required">*</span></label>
+                <input 
+                  type="text" 
+                  id="contact-subject" 
+                  name="subject" 
+                  class="form-input" 
+                  placeholder="What is this about?" 
+                  required 
+                  minlength="3"
+                  aria-required="true"
+                >
+                <span class="form-error" id="subject-error" role="alert" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-message" class="form-label">Message <span class="form-required" aria-label="required">*</span></label>
+                <textarea 
+                  id="contact-message" 
+                  name="message" 
+                  class="form-textarea" 
+                  rows="5" 
+                  placeholder="Tell me about your project or inquiry..." 
+                  required 
+                  minlength="10"
+                  aria-required="true"
+                ></textarea>
+                <span class="form-error" id="message-error" role="alert" aria-live="polite"></span>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-full" id="submit-btn">
+                <span class="btn-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                </span>
+                Send Message
+              </button>
+
+              <div class="form-success" id="form-success" role="status" aria-live="polite" hidden>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                Thank you! Your message has been sent successfully.
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================ -->
+  <!-- Sticky Footer                                -->
+  <!-- ============================================ -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-container">
+      <!-- Footer Top: Brand & Quick Links -->
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span class="footer-logo">CC</span>
+          <p class="footer-tagline">Charles Chinedu Nwofor</p>
+          <p class="footer-role">Full-Stack Software Engineer</p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <h4 class="footer-nav-title">Quick Links</h4>
+          <ul class="footer-nav-list">
+            <li><a href="#home" class="footer-nav-link">Home</a></li>
+            <li><a href="#about" class="footer-nav-link">About</a></li>
+            <li><a href="#skills" class="footer-nav-link">Skills</a></li>
+            <li><a href="#projects" class="footer-nav-link">Projects</a></li>
+            <li><a href="#resume" class="footer-nav-link">Resume</a></li>
+            <li><a href="#contact" class="footer-nav-link">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer-contact">
+          <h4 class="footer-nav-title">Contact</h4>
+          <ul class="footer-contact-list">
+            <li>
+              <a href="mailto:charles.nwofor@email.com" class="footer-contact-link">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                charles.nwofor@email.com
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/charlesnwofor" target="_blank" rel="noopener noreferrer" class="footer-contact-link">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                GitHub
+              </a>
+            </li>
+            <li>
+              <a href="https://linkedin.com/in/charlesnwofor" target="_blank" rel="noopener noreferrer" class="footer-contact-link">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                LinkedIn
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Footer Bottom: Copyright & Attribution -->
+      <div class="footer-bottom">
+        <p class="footer-copyright">
+          &copy; <span id="footer-year">2026</span> Charles Chinedu Nwofor. All rights reserved.
+        </p>
+        <p class="footer-built">
+          Built with <span class="footer-heart" aria-label="love">&#10084;</span> using HTML5, CSS3 &amp; JavaScript
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================ -->
+  <!-- JavaScript                                   -->
+  <!-- ============================================ -->
+  <script src="script.js"></script>
+</body>
+</html>
